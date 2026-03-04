@@ -1,0 +1,463 @@
+
+连接器　版本8.7.7.220718
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_DISPLAY.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_KEYSCAN.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_WORK.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\STARTUP1_L.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SINGLE_FUNCTION_TEST.OBJ
+Input Object File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\RS232.OBJ
+
+Input Library File: D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB
+Input Library File: D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\v3_lmrsc.lib
+Input Library File: d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib
+
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     0000h     0000h    0001h      CODE               @code (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0001h     0012h    0012h      CODE               _stop_charge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0014h     0017h    0004h      CODE               @int0_code (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0018h     001eh    0007h      CODE               @ROMDATA_BASE (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\STARTUP1_L.OBJ)
+     00h     0020h     0023h    0004h      CODE               @ctm1_code (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0024h     0027h    0004h      CODE               _UP_DUTY (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     0028h     002dh    0006h      CODE               _stop_work (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0030h     0033h    0004h      CODE               @tb0_code (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0034h     0037h    0004h      CODE               @tb1_code (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0038h     0058h    0021h      CODE               @start (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0059h     007dh    0025h      CODE               @crom (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SINGLE_FUNCTION_TEST.OBJ)
+     00h     007eh     00a8h    002bh      CODE               _func_charge_init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     00a9h     00d9h    0031h      CODE               _fun_HT8_mppt_chg_Config (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     00dah     0166h    008dh      CODE               _func_charge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     0167h     0292h    012ch      CODE               _func_deal_data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_DISPLAY.OBJ)
+     00h     0293h     03a1h    010fh      CODE               _deal_data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_DISPLAY.OBJ)
+     00h     03a2h     0437h    0096h      CODE               _trim_ocp (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     0438h     047ah    0043h      CODE               _func_init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     047bh     048fh    0015h      CODE               _ocp_setting (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     0490h     04e6h    0057h      CODE               _func_work (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_WORK.OBJ)
+     00h     04e7h     0552h    006ch      CODE               _ADC10Data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0553h     0566h    0014h      CODE               _pir_mode (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0567h     060ch    00a6h      CODE               _charge_or_discharge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     060dh     07e5h    01d9h      CODE               _ad_detect (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     07e6h     07f1h    000ch      CODE               _Primary_Fun (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     07f2h     081ch    002bh      CODE               _main (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     081dh     084dh    0031h      CODE               _pcData (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     084eh     08bbh    006eh      CODE               _int0 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     08bch     0914h    0059h      CODE               _tb0 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0915h     091ch    0008h      CODE               _tb1 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     091dh     0930h    0014h      CODE               _ctm1 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0931h     0934h    0004h      CODE               _Rs232_Init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\RS232.OBJ)
+     00h     0935h     0950h    001ch      CODE               _Rs232Out (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\RS232.OBJ)
+     00h     0951h     0975h    0025h      CODE               _builtin_holtek_divmodhi4_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0976h     0994h    001fh      CODE               _builtin_holtek_mulsi3_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0995h     09d7h    0043h      CODE               _builtin_holtek_divmodsi4_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     09d8h     09e1h    000ah      CODE               __DELAYX (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     09e2h     09efh    000eh      CODE               _builtin_holtek_delay_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     09f0h     0bd4h    01e5h      CODE               _Fun_MPPT_PNO_F_FUNC (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     0080h     0080h    0001h      DATA     99        @data_ra (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0081h     0081h    0001h      DATA     128       @data_rb (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0082h     0082h    0001h      DATA     109       @data_rc (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0083h     0083h    0001h      DATA     127       @data_rd (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0084h     0084h    0001h      DATA     117       @data_re (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0085h     0085h    0001h      DATA     59        @data_rf (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0086h     0086h    0001h      DATA     60        @data_rg (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0087h     0087h    0001h      DATA     2         @data_r114 (isr:ra~rh)
+     00h     0088h     0088h    0001h      DATA     2         @data_r214 (isr:ra~rh)
+     00h     0089h     0089h    0001h      DATA     3         @data_ra14 (isr:ra~rh)
+     00h     008ah     008ah    0001h      DATA     2         @data_r130 (isr:ra~rh)
+     00h     008bh     008bh    0001h      DATA     2         @data_r230 (isr:ra~rh)
+     00h     008ch     008ch    0001h      DATA     6         @data_ra30 (isr:ra~rh)
+     00h     008dh     008dh    0001h      DATA     2         @data_r134 (isr:ra~rh)
+     00h     008eh     008eh    0001h      DATA     2         @data_r234 (isr:ra~rh)
+     00h     008fh     008fh    0001h      DATA     2         @data_r120 (isr:ra~rh)
+     00h     0090h     0090h    0001h      DATA     2         @data_r220 (isr:ra~rh)
+     00h     00a6h     00a6h    0001h      DATA     17        @HCCINIT_BAT_Count (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00a7h     00a7h    0001h      DATA     11        @HCCINIT_BAT_Step (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00a8h     00a8h    0001h      DATA     10        @HCCINIT_irbitcnt (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00a9h     00a9h    0001h      DATA     8         @HCCINIT_irdata (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00aah     00aah    0001h      DATA     4         @HCCINIT___j_2342 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     00abh     00abh    0001h      DATA     4         @HCCINIT___key_state_2347 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SINGLE_FUNCTION_TEST.OBJ)
+     00h     00ach     00ach    0001h      DATA     0         @HCCINIT_CHARGE_LOW_I (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00adh     00adh    0001h      DATA     0         @HCCINIT_DUTYL_BUFF (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00aeh     00aeh    0001h      DATA     44        @HCCINIT0_flag_other2 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00afh     00afh    0001h      DATA     39        @HCCINIT0_flag_other1 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00b0h     00b0h    0001h      DATA     33        @HCCINIT0_flag_charge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00b1h     00b1h    0001h      DATA     31        @HCCINIT0_flag_other (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00b2h     00b2h    0001h      DATA     29        @HCCINIT0_flag_workstage (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00b3h     00c1h    000fh      DATA     13.467    @HCCINIT0_HT8_v_MPPT_PNO (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     00c2h     00c2h    0001h      DATA     13        @HCCINIT0_gv8u_P_and_O_Debounce (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     00c3h     00c4h    0002h      DATA     11.5      @HCCINIT0_gv16_Delta_BAT_I (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     00c5h     00c6h    0002h      DATA     10        @HCCINIT0_ad_bat_isen (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00c7h     00c7h    0001h      DATA     10        @HCCINIT0_irtime (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00c8h     00c8h    0001h      DATA     10        @HCCINIT0_charge_phase (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00c9h     00cah    0002h      DATA     9         @HCCINIT0_ad_pv_isen (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00cbh     00cbh    0001h      DATA     7         @HCCINIT0_bat_I_lowdebouce (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00cch     00cdh    0002h      DATA     7         @HCCINIT0_ad_bat_vol (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00ceh     00cfh    0002h      DATA     7         @HCCINIT0_ad_pv_vol (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00d0h     00d1h    0002h      DATA     7         @HCCINIT0_gv16u_PV_I (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     00d2h     00d2h    0001h      DATA     6         @HCCINIT0_gv8u_OV_OC_Debounce (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     00d3h     00d3h    0001h      DATA     6         @HCCINIT0_gv8u_BATI_min_Debounce (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     00d4h     00d4h    0001h      DATA     4         @HCCINIT0_debounce_pv_vol (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00d5h     00d5h    0001h      DATA     3         @HCCINIT0_debounce_bat_vol (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00d6h     00d7h    0002h      DATA     2         @HCCINIT0_gv16u_PanelPower (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     00d8h     00e9h    0012h      DATA     1.1667    @HCCINIT0_Digital3_display (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+     00h     00eah     00eah    0001h      DATA     1         @HCCINIT0_ad_ntc (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\VARIABLE.OBJ)
+
+     Local Sections
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     00a6h     00a6h    0000h      LOCAL    0         @dummy (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     00a6h     00a6h    0000h      LOCAL    0         _main (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _Rs232_Init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\RS232.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         __DELAYX (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     009bh     009bh    0000h      LOCAL    0         _func_init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     009ah     009ah    0001h      LOCAL    6         _trim_ocp (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     0092h     0099h    0008h      LOCAL    4.75      _ADC10Data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     00a6h     00a6h    0000h      LOCAL    0         _Primary_Fun (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     009eh     009eh    0001h      LOCAL    12        _ad_detect (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0092h     0099h    0008h      LOCAL    19.125    _builtin_holtek_divmodhi4_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0093h     0093h    0000h      LOCAL    0         _stop_charge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0092h     0092h    0001h      LOCAL    2         _ocp_setting (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_INIT.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _stop_work (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0092h     009dh    000ch      LOCAL    16.083    _builtin_holtek_mulsi3_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00a6h     00a6h    0000h      LOCAL    0         _charge_or_discharge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     0092h     0092h    0001h      LOCAL    7         _builtin_holtek_delay_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00a5h     00a5h    0001h      LOCAL    3         _func_charge (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _fun_HT8_mppt_chg_Config (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     00a0h     00a4h    0005h      LOCAL    1.8       _Fun_MPPT_PNO_F_FUNC (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\HT8_MPPT.lib)
+     00h     0092h     009fh    000eh      LOCAL    7.5       _builtin_holtek_divmodsi4_isr00 (D:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     009ah     009ah    0000h      LOCAL    0         _func_charge_init (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _UP_DUTY (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_CHARGE.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _func_work (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_WORK.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         _pir_mode (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\SUB.OBJ)
+     00h     00a0h     00a3h    0004h      LOCAL    5.25      _deal_data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_DISPLAY.OBJ)
+     00h     0092h     0092h    0001h      LOCAL    4         _Rs232Out (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\RS232.OBJ)
+     00h     0093h     0093h    0000h      LOCAL    0         _pcData (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     009ah     009bh    0002h      LOCAL    10        _func_deal_data (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\FUNC_DISPLAY.OBJ)
+     00h     0092h     0092h    0000h      LOCAL    0         @dummy20 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0001h      LOCAL    4         _int0 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         @dummy48 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         _tb0 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         @dummy52 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         _tb1 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         @dummy32 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+     00h     0091h     0091h    0000h      LOCAL    0         _ctm1 (d:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ)
+
+     Public Symbols Information
+     Address            Public by Name
+     04e7h              _ADC10Data
+     00a6h              _BAT_Count
+     00a7h              _BAT_Step
+     00ach              _CHARGE_LOW_I
+     00adh              _DUTYL_BUFF
+     00d8h              _Digital3_display
+     09f0h              _Fun_MPPT_PNO_F_FUNC
+     00b3h              _HT8_v_MPPT_PNO
+     07e6h              _Primary_Fun
+     0935h              _Rs232Out
+     0931h              _Rs232_Init
+     0024h              _UP_DUTY
+     09dbh              __DELAYX0
+     09dah              __DELAYX1
+     09dah              __DELAYX2
+     09d9h              __DELAYX3
+     09d9h              __DELAYX4
+     09d8h              __DELAYX5
+     09d8h              __DELAYX6
+     09e4h              __DELAYY0_isr00
+     09e4h              __DELAYY1_isr00
+     09e3h              __DELAYY2_isr00
+     09e3h              __DELAYY3_isr00
+     09e2h              __DELAYY4_isr00
+     09e2h              __DELAYY5_isr00
+     00c5h              _ad_bat_isen
+     00cch              _ad_bat_vol
+     060dh              _ad_detect
+     00eah              _ad_ntc
+     00c9h              _ad_pv_isen
+     00ceh              _ad_pv_vol
+     00cbh              _bat_I_lowdebouce
+     0976h              _builtin_holtek_mulsi3_isr00
+     009ch              _builtin_holtek_mulsi3_isr00_2
+     0951h              _builtin_holtek_udivmodhi4_isr00
+     0995h              _builtin_holtek_udivmodsi4_isr00
+     009fh              _builtin_holtek_udivmodsi4_isr00_2
+     0567h              _charge_or_discharge
+     00c8h              _charge_phase
+     091dh              _ctm1
+     0293h              _deal_data
+     00d5h              _debounce_bat_vol
+     00d4h              _debounce_pv_vol
+     00b0h              _flag_charge
+     00b1h              _flag_other
+     00afh              _flag_other1
+     00aeh              _flag_other2
+     00b2h              _flag_workstage
+     00a9h              _fun_HT8_mppt_chg_Config
+     00dah              _func_charge
+     007eh              _func_charge_init
+     0167h              _func_deal_data
+     009ah              _func_deal_data_2
+     0438h              _func_init
+     0490h              _func_work
+     00c3h              _gv16_Delta_BAT_I
+     00d0h              _gv16u_PV_I
+     00d6h              _gv16u_PanelPower
+     00d3h              _gv8u_BATI_min_Debounce
+     00d2h              _gv8u_OV_OC_Debounce
+     00c2h              _gv8u_P_and_O_Debounce
+     084eh              _int0
+     00a8h              _irbitcnt
+     00a9h              _irdata
+     00c7h              _irtime
+     07f2h              _main
+     047bh              _ocp_setting
+     081dh              _pcData
+     0553h              _pir_mode
+     0001h              _stop_charge
+     0028h              _stop_work
+     08bch              _tb0
+     0915h              _tb1
+     03a2h              _trim_ocp
+     0087h              r114
+     008fh              r120
+     008ah              r130
+     008dh              r134
+     0088h              r214
+     0090h              r220
+     008bh              r230
+     008eh              r234
+     0080h              ra
+     0089h              ra14
+     008ch              ra30
+     0081h              rb
+     0082h              rc
+     0083h              rd
+     0084h              re
+     0085h              rf
+     0086h              rg
+     0017h              startup_value_1
+
+     Address            Public by Value
+     0001h              _stop_charge
+     0017h              startup_value_1
+     0024h              _UP_DUTY
+     0028h              _stop_work
+     007eh              _func_charge_init
+     0080h              ra
+     0081h              rb
+     0082h              rc
+     0083h              rd
+     0084h              re
+     0085h              rf
+     0086h              rg
+     0087h              r114
+     0088h              r214
+     0089h              ra14
+     008ah              r130
+     008bh              r230
+     008ch              ra30
+     008dh              r134
+     008eh              r234
+     008fh              r120
+     0090h              r220
+     009ah              _func_deal_data_2
+     009ch              _builtin_holtek_mulsi3_isr00_2
+     009fh              _builtin_holtek_udivmodsi4_isr00_2
+     00a6h              _BAT_Count
+     00a7h              _BAT_Step
+     00a8h              _irbitcnt
+     00a9h              _fun_HT8_mppt_chg_Config
+     00a9h              _irdata
+     00ach              _CHARGE_LOW_I
+     00adh              _DUTYL_BUFF
+     00aeh              _flag_other2
+     00afh              _flag_other1
+     00b0h              _flag_charge
+     00b1h              _flag_other
+     00b2h              _flag_workstage
+     00b3h              _HT8_v_MPPT_PNO
+     00c2h              _gv8u_P_and_O_Debounce
+     00c3h              _gv16_Delta_BAT_I
+     00c5h              _ad_bat_isen
+     00c7h              _irtime
+     00c8h              _charge_phase
+     00c9h              _ad_pv_isen
+     00cbh              _bat_I_lowdebouce
+     00cch              _ad_bat_vol
+     00ceh              _ad_pv_vol
+     00d0h              _gv16u_PV_I
+     00d2h              _gv8u_OV_OC_Debounce
+     00d3h              _gv8u_BATI_min_Debounce
+     00d4h              _debounce_pv_vol
+     00d5h              _debounce_bat_vol
+     00d6h              _gv16u_PanelPower
+     00d8h              _Digital3_display
+     00dah              _func_charge
+     00eah              _ad_ntc
+     0167h              _func_deal_data
+     0293h              _deal_data
+     03a2h              _trim_ocp
+     0438h              _func_init
+     047bh              _ocp_setting
+     0490h              _func_work
+     04e7h              _ADC10Data
+     0553h              _pir_mode
+     0567h              _charge_or_discharge
+     060dh              _ad_detect
+     07e6h              _Primary_Fun
+     07f2h              _main
+     081dh              _pcData
+     084eh              _int0
+     08bch              _tb0
+     0915h              _tb1
+     091dh              _ctm1
+     0931h              _Rs232_Init
+     0935h              _Rs232Out
+     0951h              _builtin_holtek_udivmodhi4_isr00
+     0976h              _builtin_holtek_mulsi3_isr00
+     0995h              _builtin_holtek_udivmodsi4_isr00
+     09d8h              __DELAYX6
+     09d8h              __DELAYX5
+     09d9h              __DELAYX4
+     09d9h              __DELAYX3
+     09dah              __DELAYX2
+     09dah              __DELAYX1
+     09dbh              __DELAYX0
+     09e2h              __DELAYY5_isr00
+     09e2h              __DELAYY4_isr00
+     09e3h              __DELAYY3_isr00
+     09e3h              __DELAYY2_isr00
+     09e4h              __DELAYY1_isr00
+     09e4h              __DELAYY0_isr00
+     09f0h              _Fun_MPPT_PNO_F_FUNC
+
+
+ROM Usage Statistics
+     Size      Used     Percentage
+     1000h     0bd1h    73%
+
+RAM Usage Statistics
+    Bank      Size      Used     Percentage
+     00h       0080h     006bh    83%
+     01h       0080h     0026h    29%
+     Total     0100h     0091h    56%
+
+Use Stack Count
+_func_display: 1
+_func_keyscan: 2
+_ntc_detect: 2
+_ir_process: 2
+_main: 5
+_int0: 0
+_tb0: 0
+_tb1: 0
+_ctm1: 0
+_Segment_Function_Test: 1
+_Buck_Pwm_Test: 3
+_ADC_Test: 3
+_key_func: 1
+
+Call Tree
+    _func_display
+        _Crom2Prom (0)
+        _func_show_num (0)
+    _func_keyscan
+        __DELAYX (0)
+        _stop_work (0)
+        _stop_charge (0)
+            _ocp_setting (1)
+    _ntc_detect
+        _ADC10Data (0)
+        _stop_work (0)
+        _stop_charge (0)
+            _ocp_setting (1)
+    _ir_process
+        _stop_charge (0)
+            _ocp_setting (1)
+    @dummy
+        _main (0)
+            _Rs232_Init (1)
+            __DELAYX (1)
+            _func_init (1)
+                _trim_ocp (2)
+                    _ADC10Data (3)
+            _Primary_Fun (1)
+                _ad_detect (2)
+                    _ADC10Data (3)
+                    _builtin_holtek_divmodhi4_isr00 (3)
+                    _stop_charge (3)
+                        _ocp_setting (4)
+                    _stop_work (3)
+                    _builtin_holtek_mulsi3_isr00 (3)
+                _charge_or_discharge (2)
+                    _builtin_holtek_delay_isr00 (3)
+                    _ADC10Data (3)
+                    _stop_charge (3)
+                        _ocp_setting (4)
+                    _ocp_setting (3)
+                    _func_charge (3)
+                        _fun_HT8_mppt_chg_Config (4)
+                        _Fun_MPPT_PNO_F_FUNC (4)
+                            _builtin_holtek_mulsi3_isr00 (5)
+                            _builtin_holtek_divmodsi4_isr00 (5)
+                        _func_charge_init (4)
+                            _ADC10Data (5)
+                            _ocp_setting (5)
+                        _stop_charge (4)
+                            _ocp_setting (5)
+                        _UP_DUTY (4)
+                    _func_work (3)
+                        _pir_mode (4)
+                    _stop_work (3)
+            _deal_data (1)
+                _Rs232Out (2)
+                    __DELAYX (3)
+                _pcData (2)
+                    _Rs232Out (3)
+                        __DELAYX (4)
+                _builtin_holtek_mulsi3_isr00 (2)
+                _builtin_holtek_divmodsi4_isr00 (2)
+                _func_deal_data (2)
+                    _builtin_holtek_divmodhi4_isr00 (3)
+    @dummy20
+        _int0 (0)
+    @dummy48
+        _tb0 (0)
+    @dummy52
+        _tb1 (0)
+    @dummy32
+        _ctm1 (0)
+    _Segment_Function_Test
+        _builtin_holtek_divmodhi4_isr00 (0)
+        _func_show_num (0)
+        _builtin_holtek_delay_isr00 (0)
+    _Buck_Pwm_Test
+        _func_init (0)
+            _trim_ocp (1)
+                _ADC10Data (2)
+        _Rs232_Init (0)
+    _ADC_Test
+        _ADC10Data (0)
+        _builtin_holtek_mulsi3_isr00 (0)
+        _Rs232_Send_Str (0)
+            _Rs232_Init (1)
+            _Crom2Prom (1)
+            _Rs232Out (1)
+                __DELAYX (2)
+        _Rs232_Send_Data (0)
+            _Rs232_Init (1)
+            _builtin_holtek_divmodhi4_isr00 (1)
+            _Rs232Out (1)
+                __DELAYX (2)
+    _key_func
+        _key_init (0)
+        _builtin_holtek_delay_isr00 (0)
+        _key_reset (0)
+
+HLINK : 程序的开始执行点在程序段'@code'（地址0）。定义在'd:\users\123580\downloads\an0617\mppt_light_bp45fh4nb_v1.0\output\MPPT_LIGHT_BP45FH4NB_VOL1.0.OBJ' 文件中
+
+错误总数 : 0  警告总数 : 0
